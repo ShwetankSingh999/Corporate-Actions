@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive Guide to Corporate Actions – Types, Life Cycles, SWIFT Messaging, Institutions, and End-to-End Processing Flow">
+  <title>Interactive Guide to Corporate Actions | Capital Markets</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ========== NAVIGATION ========== -->
+<nav class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <div class="nav-logo">⚡ Corporate Actions</div>
+    <div class="nav-hamburger" id="navHamburger" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#introduction">Introduction</a></li>
+      <li><a href="#types">Types</a></li>
+      <li><a href="#lifecycle">Life Cycle</a></li>
+      <li><a href="#subscription">Subscription</a></li>
+      <li><a href="#dates">Dates & Accruals</a></li>
+      <li><a href="#institutions">Institutions</a></li>
+      <li><a href="#swift">SWIFT Messages</a></li>
+      <li><a href="#example">Example Flow</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <div class="hero-badge">📘 Capital Markets Education</div>
+    <h1>The Complete Guide to<br><span class="gradient-text">Corporate Actions</span></h1>
+    <p>Explore every facet of corporate actions — from announcement to settlement. Understand the types, life cycles, institutional players, SWIFT messaging, taxes, fees, and real-world processing flows.</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="number">8+</div><div class="label">Sections</div></div>
+      <div class="hero-stat"><div class="number">5</div><div class="label">SWIFT Messages</div></div>
+      <div class="hero-stat"><div class="number">7</div><div class="label">Flow Steps</div></div>
+      <div class="hero-stat"><div class="number">5+</div><div class="label">Institutions</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== INTRODUCTION ========== -->
+<section class="section" id="introduction">
+  <div class="section-header fade-in">
+    <span class="section-label">Overview</span>
+    <h2 class="section-title">What Are Corporate Actions?</h2>
+    <p class="section-subtitle">Events initiated by a publicly traded company that bring changes to its securities and directly impact shareholders.</p>
+  </div>
+  <div class="grid-2 fade-in">
+    <div class="card">
+      <div class="card-icon icon-teal">📋</div>
+      <h3>Definition</h3>
+      <p>A <span class="tooltip-trigger" data-tooltip="An action taken by a corporation that affects the stakeholders of the company including shareholders and bondholders.">corporate action</span> is any event initiated by a public company that affects the securities it has issued. These range from simple dividend payments to complex restructurings like mergers and acquisitions. Each event triggers a chain of processing activities across multiple institutions.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon icon-gold">🏛️</div>
+      <h3>Why They Matter</h3>
+      <ul>
+        <li>Directly impact the <strong>value</strong> and <strong>quantity</strong> of securities held by investors</li>
+        <li>Require precise <strong>coordination</strong> across custodians, depositories, and clearing houses</li>
+        <li>Involve strict <strong>regulatory compliance</strong> and tax reporting obligations</li>
+        <li>Affect <strong>portfolio valuation</strong>, NAV calculations, and risk metrics</li>
+        <li>Drive significant <strong>operational volume</strong> — billions processed annually worldwide</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TYPES ========== -->
+<section class="section" id="types">
+  <div class="section-header fade-in">
+    <span class="section-label">Classification</span>
+    <h2 class="section-title">Types of Corporate Actions</h2>
+    <p class="section-subtitle">Corporate actions are classified by whether shareholder participation is required.</p>
+  </div>
+
+  <div class="tabs fade-in" id="typeTabs">
+    <button class="tab-btn active" data-tab="mandatory">Mandatory</button>
+    <button class="tab-btn" data-tab="voluntary">Voluntary</button>
+    <button class="tab-btn" data-tab="choice">Mandatory with Choice</button>
+  </div>
+
+  <!-- Mandatory -->
+  <div class="tab-panel active" id="tab-mandatory">
+    <div class="grid-3 stagger-children">
+      <div class="card">
+        <div class="card-icon icon-teal">💰</div>
+        <span class="status-badge badge-mandatory">Mandatory</span>
+        <h3>Cash Dividend</h3>
+        <p>A distribution of a portion of the company's earnings to shareholders. Paid on a per-share basis on the payment date to holders as of the record date.</p>
+        <ul>
+          <li>Declared as amount per share (e.g., $0.50/share)</li>
+          <li>Reduces retained earnings</li>
+          <li>Subject to <span class="tooltip-trigger" data-tooltip="Tax deducted at source on dividend income, typically ranging from 10–30% depending on jurisdiction and treaty.">withholding tax</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-icon icon-blue">🔀</div>
+        <span class="status-badge badge-mandatory">Mandatory</span>
+        <h3>Stock Split</h3>
+        <p>Company divides existing shares into multiples. A 2:1 split doubles share count while halving the price — total value remains constant.</p>
+        <ul>
+          <li>Forward split: increases share count, reduces price</li>
+          <li>Reverse split: reduces share count, increases price</li>
+          <li>Adjusts outstanding shares and market price proportionally</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-icon icon-rose">🤝</div>
+        <span class="status-badge badge-mandatory">Mandatory</span>
+        <h3>Merger / Acquisition</h3>
+        <p>Two companies combine (merger) or one absorbs another (acquisition). Shareholders receive cash, shares of the acquiring company, or a combination.</p>
+        <ul>
+          <li>Cash merger: shareholders receive cash per share</li>
+          <li>Stock merger: shares converted at an exchange ratio</li>
+          <li>Requires regulatory and shareholder approval</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Voluntary -->
+  <div class="tab-panel" id="tab-voluntary">
+    <div class="grid-3 stagger-children">
+      <div class="card">
+        <div class="card-icon icon-blue">📜</div>
+        <span class="status-badge badge-voluntary">Voluntary</span>
+        <h3>Rights Issue</h3>
+        <p>Existing shareholders are offered new shares at a discounted price in proportion to their holdings. Shareholders choose whether to subscribe.</p>
+        <ul>
+          <li>Offered pro-rata to existing holders</li>
+          <li>Rights can often be traded on the market</li>
+          <li>Can lead to <span class="tooltip-trigger" data-tooltip="When demand for the new shares exceeds the number of shares available.">oversubscription</span> or undersubscription</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-icon icon-purple">📨</div>
+        <span class="status-badge badge-voluntary">Voluntary</span>
+        <h3>Tender Offer</h3>
+        <p>An open offer to all shareholders to sell (tender) their shares at a specified price, usually at a premium to market. Often used in acquisitions.</p>
+        <ul>
+          <li>Can be by the company itself (buyback) or a third party</li>
+          <li>Fixed price or Dutch auction format</li>
+          <li>Subject to minimum acceptance conditions</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-icon icon-orange">🗳️</div>
+        <span class="status-badge badge-voluntary">Voluntary</span>
+        <h3>Proxy Voting</h3>
+        <p>Shareholders vote on company resolutions such as board elections, executive pay, and other governance matters at the annual general meeting (AGM).</p>
+        <ul>
+          <li>Proxy cards distributed via custodian chain</li>
+          <li>Votes cast electronically or by paper ballot</li>
+          <li>Institutional investors often follow ISS/Glass Lewis guidelines</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mandatory with Choice -->
+  <div class="tab-panel" id="tab-choice">
+    <div class="grid-3 stagger-children">
+      <div class="card">
+        <div class="card-icon icon-gold">💎</div>
+        <span class="status-badge badge-choice">Choice</span>
+        <h3>Dividend Option (Cash vs. Stock)</h3>
+        <p>Shareholders receive the dividend by default (usually cash), but can elect an alternative — typically additional shares (scrip dividend) instead of cash.</p>
+        <ul>
+          <li>Default option applied if no election made by deadline</li>
+          <li>Stock option may offer a premium to cash equivalent</li>
+          <li>Tax treatment may differ between options</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-icon icon-teal">🔄</div>
+        <span class="status-badge badge-choice">Choice</span>
+        <h3>Optional Redemption</h3>
+        <p>Bondholders can choose early redemption at par or a specified premium, typically triggered by certain conditions such as a change of control.</p>
+        <ul>
+          <li>Holder must elect within a specified window</li>
+          <li>Default is to remain invested if no election</li>
+          <li>May involve make-whole premium calculations</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-icon icon-purple">📊</div>
+        <span class="status-badge badge-choice">Choice</span>
+        <h3>Conversion Offer</h3>
+        <p>Convertible securities holders can choose to convert their bonds/preferred shares into common stock at a predetermined ratio.</p>
+        <ul>
+          <li>Conversion ratio set at issuance</li>
+          <li>Decision depends on stock price vs. conversion price</li>
+          <li>Affects capital structure (debt → equity)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== LIFE CYCLE ========== -->
+<section class="section" id="lifecycle">
+  <div class="section-header fade-in">
+    <span class="section-label">Process</span>
+    <h2 class="section-title">Corporate Action Life Cycle</h2>
+    <p class="section-subtitle">Every corporate action follows a structured life cycle from announcement through settlement.</p>
+  </div>
+
+  <div class="timeline fade-in">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">Stage 1 — Announcement</div>
+      <h3>📢 Announcement Date</h3>
+      <p>The issuing company publicly declares the corporate action. Details include the type of event, applicable ratios/amounts, and all key dates. This triggers notification flows throughout the securities chain — depositories, custodians, and information vendors disseminate the information via SWIFT MT564 messages and data feeds.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">Stage 2 — Ex-Date</div>
+      <h3>📅 Ex-Date</h3>
+      <p>The <span class="tooltip-trigger" data-tooltip="The date on and after which a buyer of the stock will not receive the pending dividend or entitlement. Typically T-1 before record date.">ex-date</span> is when the stock begins trading without the entitlement. Buyers on or after this date do NOT receive the benefit. This date is critical for trade settlement alignment — trades settled before the record date qualify; those settling after do not. Market price typically adjusts downward by the dividend amount on this date.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">Stage 3 — Record Date</div>
+      <h3>📝 Record Date</h3>
+      <p>The <span class="tooltip-trigger" data-tooltip="The cut-off date set by the company to determine which shareholders are eligible to receive the benefit.">record date</span> is the snapshot date. Holders of record — those whose names appear on the company's register at the end of this day — are entitled to the action's benefit. Custodians and depositories verify positions and prepare entitlement calculations.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">Stage 4 — Payment / Effective Date</div>
+      <h3>💳 Payment Date</h3>
+      <p>Cash or securities are distributed to eligible shareholders. For cash dividends, funds flow from the issuer through the depository and custodian chain to the investor's account. Net amounts reflect applicable <span class="tooltip-trigger" data-tooltip="Taxes withheld at the source country before distribution, rates vary by jurisdiction and applicable tax treaties.">withholding taxes</span> and fees. Confirmation messages (MT566) are sent to all parties.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SUBSCRIPTION ========== -->
+<section class="section" id="subscription">
+  <div class="section-header fade-in">
+    <span class="section-label">Allocation</span>
+    <h2 class="section-title">Oversubscription & Undersubscription</h2>
+    <p class="section-subtitle">When a voluntary corporate action involves subscription, demand may exceed or fall short of supply.</p>
+  </div>
+
+  <div class="grid-2 fade-in">
+    <div class="card" style="border-top: 3px solid var(--accent-rose);">
+      <div class="card-icon icon-rose">📈</div>
+      <h3>Oversubscription</h3>
+      <p>Occurs when total investor demand exceeds the number of securities available for allocation.</p>
+      <ul>
+        <li><strong>Pro-rata allocation</strong> — shares distributed proportional to each investor's application size</li>
+        <li><strong>Lottery system</strong> — random selection among applicants (common in IPOs in some markets)</li>
+        <li><strong>Scaling back</strong> — each application reduced by the same percentage</li>
+        <li>Excess application money is <strong>refunded</strong> to investors</li>
+        <li>Indicates strong market demand and investor confidence</li>
+      </ul>
+      <div class="calc-box" style="margin-top: var(--space-lg);">
+        <div style="font-family: var(--font-heading); font-weight: 600; color: var(--accent-rose); margin-bottom: var(--space-sm);">Example — 3x Oversubscribed Rights Issue</div>
+        <div class="calc-line"><span class="calc-label">Shares offered</span><span class="calc-value">1,000,000</span></div>
+        <div class="calc-line"><span class="calc-label">Total subscribed</span><span class="calc-value">3,000,000</span></div>
+        <div class="calc-line"><span class="calc-label">Oversubscription ratio</span><span class="calc-value">3.0x</span></div>
+        <div class="calc-line"><span class="calc-label">Investor applied for</span><span class="calc-value">9,000 shares</span></div>
+        <div class="calc-line"><span class="calc-label">Pro-rata allocation</span><span class="calc-value">3,000 shares (÷3)</span></div>
+      </div>
+    </div>
+    <div class="card" style="border-top: 3px solid var(--accent-blue);">
+      <div class="card-icon icon-blue">📉</div>
+      <h3>Undersubscription</h3>
+      <p>Occurs when total investor demand is below the number of securities offered.</p>
+      <ul>
+        <li><strong>Underwriters absorb</strong> remaining shares as per underwriting agreement</li>
+        <li><strong>Standby commitment</strong> — underwriter buys unsubscribed portion at the offer price</li>
+        <li><strong>Best-efforts basis</strong> — unsold shares may be canceled (no underwriter guarantee)</li>
+        <li>All applicants <strong>receive full allotment</strong> as requested</li>
+        <li>May signal weak market sentiment or overpriced offering</li>
+      </ul>
+      <div class="calc-box" style="margin-top: var(--space-lg);">
+        <div style="font-family: var(--font-heading); font-weight: 600; color: var(--accent-blue); margin-bottom: var(--space-sm);">Example — 60% Subscribed Rights Issue</div>
+        <div class="calc-line"><span class="calc-label">Shares offered</span><span class="calc-value">1,000,000</span></div>
+        <div class="calc-line"><span class="calc-label">Total subscribed</span><span class="calc-value">600,000</span></div>
+        <div class="calc-line"><span class="calc-label">Unsubscribed</span><span class="calc-value">400,000</span></div>
+        <div class="calc-line"><span class="calc-label">Underwriter picks up</span><span class="calc-value">400,000 shares</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== DATES & ACCRUALS ========== -->
+<section class="section" id="dates">
+  <div class="section-header fade-in">
+    <span class="section-label">Financials</span>
+    <h2 class="section-title">Key Dates, Accruals, Taxes & Fees</h2>
+    <p class="section-subtitle">Understanding the financial mechanics behind corporate action processing.</p>
+  </div>
+
+  <!-- Key Dates Table -->
+  <div class="fade-in" style="margin-bottom: var(--space-2xl);">
+    <h3 style="font-family: var(--font-heading); margin-bottom: var(--space-lg);">📅 Key Dates Reference</h3>
+    <div class="table-wrapper">
+      <table class="data-table">
+        <thead>
+          <tr><th>Date</th><th>Description</th><th>Significance</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Declaration Date</strong></td><td>Board of directors approves the action</td><td>Triggers public disclosure and notification chain</td></tr>
+          <tr><td><strong>Ex-Date</strong></td><td>First day stock trades without the entitlement</td><td>Price adjusts; buyers after this date are ineligible</td></tr>
+          <tr><td><strong>Record Date</strong></td><td>Ownership snapshot for entitlement</td><td>Determines who receives the benefit</td></tr>
+          <tr><td><strong>Election Deadline</strong></td><td>Last date for voluntary elections</td><td>Applies to voluntary / choice events only</td></tr>
+          <tr><td><strong>Payment Date</strong></td><td>Cash or shares distributed</td><td>Actual settlement of entitlements</td></tr>
+          <tr><td><strong>Market Deadline</strong></td><td>Custodian's internal cut-off for instructions</td><td>Usually 1–2 days before issuer deadline</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="grid-2 fade-in">
+    <!-- Accruals -->
+    <div class="card">
+      <div class="card-icon icon-teal">📊</div>
+      <h3>Dividend Accrual Calculation</h3>
+      <p>Accruals represent the recognition of income earned but not yet received. For dividends, accrual begins on the ex-date.</p>
+      <div class="calc-box" style="margin-top: var(--space-lg);">
+        <div style="font-family: var(--font-heading); font-weight: 600; color: var(--accent-teal); margin-bottom: var(--space-sm);">Example — Cash Dividend Accrual</div>
+        <div class="calc-line"><span class="calc-label">Shares held</span><span class="calc-value">10,000</span></div>
+        <div class="calc-line"><span class="calc-label">Dividend per share</span><span class="calc-value">$2.50</span></div>
+        <div class="calc-line"><span class="calc-label">Gross entitlement</span><span class="calc-value">$25,000.00</span></div>
+        <div class="calc-line"><span class="calc-label">Withholding tax (15%)</span><span class="calc-value">– $3,750.00</span></div>
+        <div class="calc-line"><span class="calc-label">Custodian fee</span><span class="calc-value">– $25.00</span></div>
+        <div class="calc-line"><span class="calc-label">Net receivable</span><span class="calc-value">$21,225.00</span></div>
+      </div>
+    </div>
+
+    <!-- Interest Accrual for Bonds -->
+    <div class="card">
+      <div class="card-icon icon-gold">🏦</div>
+      <h3>Bond Interest Accrual</h3>
+      <p>Bond interest accrues daily and is calculated from the last coupon date to the settlement date using the applicable day-count convention.</p>
+      <div class="calc-box" style="margin-top: var(--space-lg);">
+        <div style="font-family: var(--font-heading); font-weight: 600; color: var(--accent-gold); margin-bottom: var(--space-sm);">Example — Semi-Annual Bond Coupon (30/360)</div>
+        <div class="calc-line"><span class="calc-label">Face value</span><span class="calc-value">$100,000</span></div>
+        <div class="calc-line"><span class="calc-label">Annual coupon rate</span><span class="calc-value">5.00%</span></div>
+        <div class="calc-line"><span class="calc-label">Semi-annual coupon</span><span class="calc-value">$2,500.00</span></div>
+        <div class="calc-line"><span class="calc-label">Days accrued (90 of 180)</span><span class="calc-value">50%</span></div>
+        <div class="calc-line"><span class="calc-label">Accrued interest</span><span class="calc-value">$1,250.00</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Taxes & Fees Table -->
+  <div class="fade-in" style="margin-top: var(--space-2xl);">
+    <h3 style="font-family: var(--font-heading); margin-bottom: var(--space-lg);">💸 Taxes & Fees Breakdown</h3>
+    <div class="table-wrapper">
+      <table class="data-table">
+        <thead>
+          <tr><th>Item</th><th>Description</th><th>Typical Rate/Amount</th><th>Paid By</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Withholding Tax (WHT)</strong></td><td>Tax deducted at source on dividends/interest</td><td>10–30% (varies by treaty)</td><td>Investor (deducted by paying agent)</td></tr>
+          <tr><td><strong>Stamp Duty</strong></td><td>Tax on transfer of securities (in some markets)</td><td>0.1–0.5%</td><td>Buyer / Seller</td></tr>
+          <tr><td><strong>Custodian Processing Fee</strong></td><td>Fee for processing the corporate action</td><td>$5–$50 per event</td><td>Investor / Fund</td></tr>
+          <tr><td><strong>Brokerage Fee</strong></td><td>Commission on resulting trades (e.g., rights selling)</td><td>0.05–0.5%</td><td>Investor</td></tr>
+          <tr><td><strong>Depositary Fee</strong></td><td>ADR/GDR depositary bank charges</td><td>$0.01–$0.05/share</td><td>ADR/GDR holder</td></tr>
+          <tr><td><strong>FX Conversion Spread</strong></td><td>Cross-currency dividend conversion markup</td><td>0.1–0.5%</td><td>Investor</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ========== INSTITUTIONS ========== -->
+<section class="section" id="institutions">
+  <div class="section-header fade-in">
+    <span class="section-label">Ecosystem</span>
+    <h2 class="section-title">Institutions & Key Players</h2>
+    <p class="section-subtitle">Multiple institutions collaborate across the corporate action processing chain.</p>
+  </div>
+
+  <div class="institutions-hub fade-in stagger-children">
+    <div class="institution-node">
+      <div class="node-icon icon-rose">🏢</div>
+      <h4>Issuer</h4>
+      <p>Company declaring the corporate action. Appoints paying agents and sets all terms.</p>
+    </div>
+    <div class="institution-node">
+      <div class="node-icon icon-gold">📋</div>
+      <h4>Registrar / Transfer Agent</h4>
+      <p>Maintains shareholder register. Determines holders of record and processes transfers.</p>
+    </div>
+    <div class="institution-node">
+      <div class="node-icon icon-teal">🏛️</div>
+      <h4>Depository (CSD)</h4>
+      <p>Central Securities Depository (e.g., NSDL, CDSL, DTC, Euroclear, Clearstream). Holds securities in dematerialized form.</p>
+    </div>
+    <div class="institution-node">
+      <div class="node-icon icon-blue">🔐</div>
+      <h4>Custodian / Sub-Custodian</h4>
+      <p>Safekeeps securities for investors. Processes entitlements, elections, and tax reclaims on behalf of clients.</p>
+    </div>
+    <div class="institution-node">
+      <div class="node-icon icon-purple">⚖️</div>
+      <h4>Clearing House (CCP)</h4>
+      <p>Acts as central counterparty for settlement. Manages delivery-vs-payment (DVP) and netting.</p>
+    </div>
+    <div class="institution-node">
+      <div class="node-icon icon-orange">💼</div>
+      <h4>Paying Agent</h4>
+      <p>Bank appointed by issuer to distribute cash or securities. Calculates net amounts after taxes.</p>
+    </div>
+    <div class="institution-node">
+      <div class="node-icon icon-teal">📡</div>
+      <h4>Information Vendor</h4>
+      <p>Providers like Bloomberg, Refinitiv, and SIX who aggregate and distribute CA data to market participants.</p>
+    </div>
+    <div class="institution-node">
+      <div class="node-icon icon-gold">👤</div>
+      <h4>Investor</h4>
+      <p>Ultimate beneficiary — institutional (funds, pensions) or retail. Receives entitlements and makes elections.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SWIFT MESSAGES ========== -->
+<section class="section" id="swift">
+  <div class="section-header fade-in">
+    <span class="section-label">Messaging</span>
+    <h2 class="section-title">ISO SWIFT Messages for Corporate Actions</h2>
+    <p class="section-subtitle">SWIFT MT5xx series messages standardize corporate action communication between institutions.</p>
+  </div>
+
+  <div class="fade-in">
+    <!-- MT564 -->
+    <div class="collapsible open">
+      <div class="collapsible-header" onclick="toggleCollapsible(this)">
+        <h3><span class="collapsible-icon icon-teal">📨</span> MT564 — Corporate Action Notification</h3>
+        <span class="collapsible-arrow">▼</span>
+      </div>
+      <div class="collapsible-body">
+        <div class="collapsible-content">
+          <p><strong>Purpose:</strong> Notify account holders about a corporate action event, its terms, and key dates.</p>
+          <div style="display: flex; gap: var(--space-md); flex-wrap: wrap; margin: var(--space-md) 0;">
+            <span class="swift-badge badge-sender">Sender: Depository / Custodian</span>
+            <span class="swift-badge badge-receiver">Receiver: Custodian / Investor</span>
+          </div>
+          <div class="swift-block">
+            <div><span class="tag">:16R:</span> <span class="field-label">GENL</span> <span class="value">— General Information Block</span></div>
+            <div><span class="tag">:20C:</span> <span class="field-label">::CORP//CA-2024-DIV-001</span> <span class="value">— Corporate Action Reference</span></div>
+            <div><span class="tag">:20C:</span> <span class="field-label">::SEME//NOTIF20240315-001</span> <span class="value">— Sender's Message Reference</span></div>
+            <div><span class="tag">:23G:</span> <span class="field-label">NEWM</span> <span class="value">— Function: New Message</span></div>
+            <div><span class="tag">:22F:</span> <span class="field-label">::CAEV//DVCA</span> <span class="value">— Event Type: Cash Dividend</span></div>
+            <div><span class="tag">:98C:</span> <span class="field-label">::RDTE//20240401</span> <span class="value">— Record Date: April 1, 2024</span></div>
+            <div><span class="tag">:98C:</span> <span class="field-label">::EXDT//20240329</span> <span class="value">— Ex-Date: March 29, 2024</span></div>
+            <div><span class="tag">:98C:</span> <span class="field-label">::PAYD//20240415</span> <span class="value">— Payment Date: April 15, 2024</span></div>
+            <div><span class="tag">:92A:</span> <span class="field-label">::GRSS//USD2.50</span> <span class="value">— Gross Dividend Rate: $2.50/share</span></div>
+            <div><span class="tag">:92A:</span> <span class="field-label">::TAXR//15.0</span> <span class="value">— Tax Rate: 15%</span></div>
+            <div><span class="tag">:35B:</span> <span class="field-label">ISIN US0378331005</span> <span class="value">— Security: Apple Inc (AAPL)</span></div>
+            <div><span class="tag">:16S:</span> <span class="field-label">GENL</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MT565 -->
+    <div class="collapsible">
+      <div class="collapsible-header" onclick="toggleCollapsible(this)">
+        <h3><span class="collapsible-icon icon-blue">📝</span> MT565 — Corporate Action Instruction</h3>
+        <span class="collapsible-arrow">▼</span>
+      </div>
+      <div class="collapsible-body">
+        <div class="collapsible-content">
+          <p><strong>Purpose:</strong> Investor / custodian sends an instruction electing an option for a voluntary or choice event.</p>
+          <div style="display: flex; gap: var(--space-md); flex-wrap: wrap; margin: var(--space-md) 0;">
+            <span class="swift-badge badge-sender">Sender: Investor / Custodian</span>
+            <span class="swift-badge badge-receiver">Receiver: Custodian / Depository</span>
+          </div>
+          <div class="swift-block">
+            <div><span class="tag">:16R:</span> <span class="field-label">GENL</span></div>
+            <div><span class="tag">:20C:</span> <span class="field-label">::CORP//CA-2024-DIV-001</span> <span class="value">— Linked CA Reference</span></div>
+            <div><span class="tag">:20C:</span> <span class="field-label">::SEME//INST20240320-001</span> <span class="value">— Instruction Reference</span></div>
+            <div><span class="tag">:23G:</span> <span class="field-label">NEWM</span> <span class="value">— New Instruction</span></div>
+            <div><span class="tag">:22F:</span> <span class="field-label">::CAOP//CASH</span> <span class="value">— Option Elected: Cash</span></div>
+            <div><span class="tag">:36B:</span> <span class="field-label">::QINS//UNIT/10000</span> <span class="value">— Instructed Quantity: 10,000 shares</span></div>
+            <div><span class="tag">:97A:</span> <span class="field-label">::SAFE//ACCT-INV-789</span> <span class="value">— Safekeeping Account</span></div>
+            <div><span class="tag">:16S:</span> <span class="field-label">GENL</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MT566 -->
+    <div class="collapsible">
+      <div class="collapsible-header" onclick="toggleCollapsible(this)">
+        <h3><span class="collapsible-icon icon-gold">✅</span> MT566 — Corporate Action Confirmation</h3>
+        <span class="collapsible-arrow">▼</span>
+      </div>
+      <div class="collapsible-body">
+        <div class="collapsible-content">
+          <p><strong>Purpose:</strong> Confirms the credit or debit resulting from a corporate action to the account holder.</p>
+          <div style="display: flex; gap: var(--space-md); flex-wrap: wrap; margin: var(--space-md) 0;">
+            <span class="swift-badge badge-sender">Sender: Depository / Custodian</span>
+            <span class="swift-badge badge-receiver">Receiver: Custodian / Investor</span>
+          </div>
+          <div class="swift-block">
+            <div><span class="tag">:16R:</span> <span class="field-label">GENL</span></div>
+            <div><span class="tag">:20C:</span> <span class="field-label">::CORP//CA-2024-DIV-001</span> <span class="value">— CA Reference</span></div>
+            <div><span class="tag">:20C:</span> <span class="field-label">::SEME//CONF20240415-001</span> <span class="value">— Confirmation Reference</span></div>
+            <div><span class="tag">:23G:</span> <span class="field-label">NEWM</span></div>
+            <div><span class="tag">:22F:</span> <span class="field-label">::CAEV//DVCA</span> <span class="value">— Event: Cash Dividend</span></div>
+            <div><span class="tag">:36B:</span> <span class="field-label">::ELIG//UNIT/10000</span> <span class="value">— Eligible: 10,000 shares</span></div>
+            <div><span class="tag">:19B:</span> <span class="field-label">::GRSS//USD25000.00</span> <span class="value">— Gross Amount: $25,000.00</span></div>
+            <div><span class="tag">:19B:</span> <span class="field-label">::TAXR//USD3750.00</span> <span class="value">— Tax Withheld: $3,750.00</span></div>
+            <div><span class="tag">:19B:</span> <span class="field-label">::NETT//USD21225.00</span> <span class="value">— Net Amount: $21,225.00</span></div>
+            <div><span class="tag">:97A:</span> <span class="field-label">::CASH//ACCT-CASH-789</span> <span class="value">— Cash Account Credited</span></div>
+            <div><span class="tag">:16S:</span> <span class="field-label">GENL</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MT567 -->
+    <div class="collapsible">
+      <div class="collapsible-header" onclick="toggleCollapsible(this)">
+        <h3><span class="collapsible-icon icon-purple">🔄</span> MT567 — Status & Processing Advice</h3>
+        <span class="collapsible-arrow">▼</span>
+      </div>
+      <div class="collapsible-body">
+        <div class="collapsible-content">
+          <p><strong>Purpose:</strong> Provides status updates on corporate action processing or previously sent instructions.</p>
+          <div style="display: flex; gap: var(--space-md); flex-wrap: wrap; margin: var(--space-md) 0;">
+            <span class="swift-badge badge-sender">Sender: Depository / Custodian</span>
+            <span class="swift-badge badge-receiver">Receiver: Custodian / Investor</span>
+          </div>
+          <div class="swift-block">
+            <div><span class="tag">:16R:</span> <span class="field-label">GENL</span></div>
+            <div><span class="tag">:20C:</span> <span class="field-label">::CORP//CA-2024-DIV-001</span> <span class="value">— CA Reference</span></div>
+            <div><span class="tag">:20C:</span> <span class="field-label">::SEME//STAT20240401-001</span> <span class="value">— Status Reference</span></div>
+            <div><span class="tag">:25D:</span> <span class="field-label">::IPRC//PACK</span> <span class="value">— Instruction Status: Accepted</span></div>
+            <div><span class="tag">:25D:</span> <span class="field-label">::EPRC//COMP</span> <span class="value">— Event Processing: Complete</span></div>
+            <div><span class="tag">:70E:</span> <span class="field-label">::ADTX//Instruction received and</span></div>
+            <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="value">accepted for processing. Payment</span></div>
+            <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="value">scheduled for April 15, 2024.</span></div>
+            <div><span class="tag">:16S:</span> <span class="field-label">GENL</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MT568 -->
+    <div class="collapsible">
+      <div class="collapsible-header" onclick="toggleCollapsible(this)">
+        <h3><span class="collapsible-icon icon-orange">📄</span> MT568 — Narrative</h3>
+        <span class="collapsible-arrow">▼</span>
+      </div>
+      <div class="collapsible-body">
+        <div class="collapsible-content">
+          <p><strong>Purpose:</strong> Free-format narrative for additional information, clarifications, or updates not covered by structured messages.</p>
+          <div style="display: flex; gap: var(--space-md); flex-wrap: wrap; margin: var(--space-md) 0;">
+            <span class="swift-badge badge-sender">Sender: Any party in the chain</span>
+            <span class="swift-badge badge-receiver">Receiver: Any party in the chain</span>
+          </div>
+          <div class="swift-block">
+            <div><span class="tag">:16R:</span> <span class="field-label">GENL</span></div>
+            <div><span class="tag">:20C:</span> <span class="field-label">::CORP//CA-2024-DIV-001</span></div>
+            <div><span class="tag">:20C:</span> <span class="field-label">::SEME//NARR20240318-001</span></div>
+            <div><span class="tag">:23G:</span> <span class="field-label">NEWM</span></div>
+            <div><span class="tag">:70E:</span> <span class="field-label">::ADTX//</span></div>
+            <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="value">IMPORTANT: Per issuer announcement dated</span></div>
+            <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="value">March 15, 2024, record date for Apple Inc</span></div>
+            <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="value">cash dividend has been amended from</span></div>
+            <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="value">March 28 to April 1, 2024. All other</span></div>
+            <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="value">terms remain unchanged.</span></div>
+            <div><span class="tag">:16S:</span> <span class="field-label">GENL</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EXAMPLE FLOW ========== -->
+<section class="section" id="example">
+  <div class="section-header fade-in">
+    <span class="section-label">End-to-End Example</span>
+    <h2 class="section-title">Dividend Distribution — Complete Flow</h2>
+    <p class="section-subtitle">Follow a real-world cash dividend from declaration to payment with SWIFT messaging at every stage.</p>
+  </div>
+
+  <div class="fade-in" style="margin-bottom: var(--space-2xl);">
+    <div class="card" style="border-left: 4px solid var(--accent-teal); margin-bottom: var(--space-xl);">
+      <h3>📋 Scenario Details</h3>
+      <p style="margin-bottom: var(--space-sm);"><strong>Issuer:</strong> Apple Inc. (AAPL) — ISIN: US0378331005</p>
+      <p style="margin-bottom: var(--space-sm);"><strong>Event:</strong> Cash Dividend — $2.50 per share</p>
+      <p style="margin-bottom: var(--space-sm);"><strong>Investor:</strong> Global Pension Fund holding 10,000 shares via a global custodian</p>
+      <p style="margin-bottom: var(--space-sm);"><strong>Announcement:</strong> March 15, 2024 — <strong>Ex-Date:</strong> March 29, 2024 — <strong>Record Date:</strong> April 1, 2024 — <strong>Payment:</strong> April 15, 2024</p>
+    </div>
+  </div>
+
+  <div class="flow-diagram fade-in">
+    <!-- Step 1 -->
+    <div class="flow-step" onclick="toggleFlowDetail(this)">
+      <div class="flow-step-number">1</div>
+      <div class="flow-step-content">
+        <h4>Issuer → Depository (DTC): Announcement</h4>
+        <p>Apple Inc. declares a $2.50/share cash dividend. The Transfer Agent notifies the Depository Trust Company (DTC).</p>
+        <div class="flow-step-meta">
+          <span class="meta-message">MT564 Notification</span>
+          <span class="meta-sender">From: Transfer Agent (BIC: DTCYUS33)</span>
+          <span class="meta-receiver">To: DTC (BIC: DTCYUS33)</span>
+        </div>
+        <div class="flow-detail-panel">
+          <div class="swift-block">
+            <div><span class="tag">:20C:</span><span class="field-label">::CORP//CA-AAPL-DIV-2024Q1</span></div>
+            <div><span class="tag">:22F:</span><span class="field-label">::CAEV//DVCA</span> <span class="value">— Cash Dividend</span></div>
+            <div><span class="tag">:35B:</span><span class="field-label">ISIN US0378331005</span> <span class="value">— Apple Inc</span></div>
+            <div><span class="tag">:92A:</span><span class="field-label">::GRSS//USD2.50</span></div>
+            <div><span class="tag">:98C:</span><span class="field-label">::RDTE//20240401</span></div>
+            <div><span class="tag">:98C:</span><span class="field-label">::PAYD//20240415</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 2 -->
+    <div class="flow-step" onclick="toggleFlowDetail(this)">
+      <div class="flow-step-number">2</div>
+      <div class="flow-step-content">
+        <h4>Depository → Global Custodian: Forward Notification</h4>
+        <p>DTC forwards the dividend details to all participant custodians holding AAPL positions.</p>
+        <div class="flow-step-meta">
+          <span class="meta-message">MT564 Notification</span>
+          <span class="meta-sender">From: DTC (BIC: DTCYUS33)</span>
+          <span class="meta-receiver">To: Global Custodian (BIC: CITIUS33)</span>
+        </div>
+        <div class="flow-detail-panel">
+          <div class="swift-block">
+            <div><span class="tag">:20C:</span><span class="field-label">::CORP//CA-AAPL-DIV-2024Q1</span></div>
+            <div><span class="tag">:23G:</span><span class="field-label">NEWM</span> <span class="value">— New Notification</span></div>
+            <div><span class="tag">:36B:</span><span class="field-label">::ELIG//UNIT/10000</span> <span class="value">— Position: 10,000 shares</span></div>
+            <div><span class="tag">:19B:</span><span class="field-label">::GRSS//USD25000.00</span> <span class="value">— Gross Entitlement</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 3 -->
+    <div class="flow-step" onclick="toggleFlowDetail(this)">
+      <div class="flow-step-number">3</div>
+      <div class="flow-step-content">
+        <h4>Global Custodian → Investor: Inform Entitlement</h4>
+        <p>The custodian notifies the Global Pension Fund of their dividend entitlement and any choices available.</p>
+        <div class="flow-step-meta">
+          <span class="meta-message">MT564 Notification</span>
+          <span class="meta-sender">From: Global Custodian (BIC: CITIUS33)</span>
+          <span class="meta-receiver">To: Investor (BIC: GPFNLU2A)</span>
+        </div>
+        <div class="flow-detail-panel">
+          <div class="swift-block">
+            <div><span class="tag">:20C:</span><span class="field-label">::CORP//CA-AAPL-DIV-2024Q1</span></div>
+            <div><span class="tag">:36B:</span><span class="field-label">::ELIG//UNIT/10000</span></div>
+            <div><span class="tag">:19B:</span><span class="field-label">::GRSS//USD25000.00</span></div>
+            <div><span class="tag">:92A:</span><span class="field-label">::TAXR//15.0</span> <span class="value">— WHT Rate</span></div>
+            <div><span class="tag">:19B:</span><span class="field-label">::NETT//USD21225.00</span> <span class="value">— Estimated Net</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 4 -->
+    <div class="flow-step" onclick="toggleFlowDetail(this)">
+      <div class="flow-step-number">4</div>
+      <div class="flow-step-content">
+        <h4>Investor → Global Custodian: Instruction (if choice)</h4>
+        <p>For mandatory-with-choice events, the investor sends an MT565 instruction electing their preferred option. For this mandatory cash dividend, this step confirms acceptance of defaulting option.</p>
+        <div class="flow-step-meta">
+          <span class="meta-message">MT565 Instruction</span>
+          <span class="meta-sender">From: Investor (BIC: GPFNLU2A)</span>
+          <span class="meta-receiver">To: Global Custodian (BIC: CITIUS33)</span>
+        </div>
+        <div class="flow-detail-panel">
+          <div class="swift-block">
+            <div><span class="tag">:20C:</span><span class="field-label">::CORP//CA-AAPL-DIV-2024Q1</span></div>
+            <div><span class="tag">:20C:</span><span class="field-label">::SEME//INST-GPF-20240320</span></div>
+            <div><span class="tag">:22F:</span><span class="field-label">::CAOP//CASH</span> <span class="value">— Election: Cash</span></div>
+            <div><span class="tag">:36B:</span><span class="field-label">::QINS//UNIT/10000</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 5 -->
+    <div class="flow-step" onclick="toggleFlowDetail(this)">
+      <div class="flow-step-number">5</div>
+      <div class="flow-step-content">
+        <h4>Depository → Clearing House → Custodian: Settlement</h4>
+        <p>On payment date, the Paying Agent distributes funds through DTC. DTC settles via the Fedwire/CHIPS system to participant banks. The clearing house ensures DVP settlement.</p>
+        <div class="flow-step-meta">
+          <span class="meta-message">MT566 Confirmation</span>
+          <span class="meta-sender">From: DTC (BIC: DTCYUS33)</span>
+          <span class="meta-receiver">To: Global Custodian (BIC: CITIUS33)</span>
+        </div>
+        <div class="flow-detail-panel">
+          <div class="swift-block">
+            <div><span class="tag">:20C:</span><span class="field-label">::CORP//CA-AAPL-DIV-2024Q1</span></div>
+            <div><span class="tag">:20C:</span><span class="field-label">::SEME//CONF-DTC-20240415</span></div>
+            <div><span class="tag">:19B:</span><span class="field-label">::GRSS//USD25000.00</span></div>
+            <div><span class="tag">:19B:</span><span class="field-label">::TAXR//USD3750.00</span></div>
+            <div><span class="tag">:19B:</span><span class="field-label">::FEES//USD25.00</span></div>
+            <div><span class="tag">:19B:</span><span class="field-label">::NETT//USD21225.00</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 6 -->
+    <div class="flow-step" onclick="toggleFlowDetail(this)">
+      <div class="flow-step-number">6</div>
+      <div class="flow-step-content">
+        <h4>Global Custodian → Investor: Payment Confirmation</h4>
+        <p>The custodian credits the investor's cash account and sends confirmation with net amount details, tax deducted, and fees applied.</p>
+        <div class="flow-step-meta">
+          <span class="meta-message">MT566 Confirmation</span>
+          <span class="meta-sender">From: Global Custodian (BIC: CITIUS33)</span>
+          <span class="meta-receiver">To: Investor (BIC: GPFNLU2A)</span>
+        </div>
+        <div class="flow-detail-panel">
+          <div class="swift-block">
+            <div><span class="tag">:20C:</span><span class="field-label">::CORP//CA-AAPL-DIV-2024Q1</span></div>
+            <div><span class="tag">:20C:</span><span class="field-label">::SEME//CONF-CITI-20240415</span></div>
+            <div><span class="tag">:36B:</span><span class="field-label">::ELIG//UNIT/10000</span></div>
+            <div><span class="tag">:19B:</span><span class="field-label">::GRSS//USD25000.00</span> <span class="value">— Gross</span></div>
+            <div><span class="tag">:19B:</span><span class="field-label">::TAXR//USD3750.00</span> <span class="value">— WHT 15%</span></div>
+            <div><span class="tag">:19B:</span><span class="field-label">::FEES//USD25.00</span> <span class="value">— Custodian Fee</span></div>
+            <div><span class="tag">:19B:</span><span class="field-label">::NETT//USD21225.00</span> <span class="value">— Net Credited</span></div>
+            <div><span class="tag">:97A:</span><span class="field-label">::CASH//GPF-USD-001</span> <span class="value">— Cash Account</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 7 -->
+    <div class="flow-step" onclick="toggleFlowDetail(this)">
+      <div class="flow-step-number">7</div>
+      <div class="flow-step-content">
+        <h4>Status & Reconciliation</h4>
+        <p>All parties reconcile positions and payments. MT567 status messages confirm processing completion. MT568 narratives communicate any exceptions or amendments.</p>
+        <div class="flow-step-meta">
+          <span class="meta-message">MT567 Status</span>
+          <span class="meta-message">MT568 Narrative</span>
+          <span class="meta-sender">From: All parties</span>
+          <span class="meta-receiver">To: All parties</span>
+        </div>
+        <div class="flow-detail-panel">
+          <div class="swift-block">
+            <div><span class="tag">:20C:</span><span class="field-label">::CORP//CA-AAPL-DIV-2024Q1</span></div>
+            <div><span class="tag">:25D:</span><span class="field-label">::IPRC//PACK</span> <span class="value">— All instructions accepted</span></div>
+            <div><span class="tag">:25D:</span><span class="field-label">::EPRC//COMP</span> <span class="value">— Event processing complete</span></div>
+            <div><span class="tag">:70E:</span><span class="field-label">::ADTX//</span></div>
+            <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="value">Dividend payment for CA-AAPL-DIV-2024Q1</span></div>
+            <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="value">processed successfully. Net USD 21,225.00</span></div>
+            <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="value">credited to account GPF-USD-001 on</span></div>
+            <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="value">April 15, 2024. No exceptions.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="footer-brand">⚡ Corporate Actions Guide</div>
+  <p>A comprehensive interactive guide to corporate action processing in capital markets.</p>
+  <p style="margin-top: var(--space-sm);">Built for education and reference purposes · 2024</p>
+</footer>
+
+<!-- Scroll-to-top Button -->
+<button class="scroll-top" id="scrollTopBtn" onclick="scrollToTop()">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
